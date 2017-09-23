@@ -18,6 +18,7 @@ As of 9/23/17 on Ubuntu 16.10
         SUBDIRS += g4dae
         SUBLIBS += G4DAE
       endif
+* modified CMakeList in persistency. Had to modify g4dae cmakelist extensively to make it work.
 * go to `build` directory
 * run cmake: 
 
